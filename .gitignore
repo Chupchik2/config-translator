@@ -1,0 +1,21 @@
+# Служебные файлы Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.coverage
+# Виртуальные окружения
+.venv/
+venv/
+# Артефакты сборки и результаты запусков
+build/
+dist/
+out/
+*.egg-info/
+# Настройки редакторов и ОС
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
