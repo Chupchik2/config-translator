@@ -1,0 +1,23 @@
+[warrior]
+hp = 100
+mana = 10
+speed = 5
+skills = [1, 2, 3]
+
+[mage]
+hp = 60
+mana = 50
+speed = 4
+skills = [4, 5, 6, 7]
+
+[progression]
+xp = [100, 250, 500, 1000, 2000]
+maxlevel = 50
+
+[[items]]
+id = 1
+damage = 15
+
+[[items]]
+id = 2
+damage = 40

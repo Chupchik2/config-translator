@@ -1,0 +1,27 @@
+[http]
+port = 8080
+address = [192, 168, 1, 10]
+backlog = 128
+
+[pool]
+workers = 4
+maxconn = 1024
+
+[pool.timeouts]
+read = 30
+write = 30
+idle = 120
+
+[ratelimit]
+perminute = 600
+burst = 4
+
+[[upstreams]]
+host = [10, 1, 1, 5]
+port = 9001
+weight = 3
+
+[[upstreams]]
+host = [10, 1, 1, 6]
+port = 9001
+weight = 1
